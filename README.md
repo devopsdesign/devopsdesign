@@ -1,315 +1,71 @@
-<h1 align="center">Hi, I'm Carlos Gámez 👋</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2496ED&center=true&vCenter=true&width=650&lines=AI-Augmented+DevOps+and+SRE+Engineer;AI+agents+for+infrastructure+and+observability;Rules+set+the+risk%2C+a+person+approves+the+change;7%2B+years+on+AWS+%C2%B7+Terraform+%C2%B7+Kubernetes" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://devopsdesign.github.io"><img src="https://img.shields.io/badge/Website-devopsdesign.github.io-7C3AED?style=flat&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/devopsdesign"><img src="https://img.shields.io/badge/LinkedIn-devopsdesign-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:devopsdesign@protonmail.com"><img src="https://img.shields.io/badge/Email-devopsdesign%40protonmail.com-8B89CC?style=flat&logo=protonmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=devopsdesign&style=flat&color=2496ED&label=Profile+Views" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/🟢_Open_to_Work-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Remote%20%C2%B7%20Hybrid%20%C2%B7%20On--site-Guadalajara%20%C2%B7%20Monterrey%20%C2%B7%20Mexico%20City-orange?style=for-the-badge" />
-</p>
 
 ---
 
-> 💼 **Open to AI DevOps, SRE, Forward Deployed, Platform, and Cloud Architecture roles** — remote, hybrid, or on-site in Guadalajara, Monterrey, or Mexico City.
->
-> 📫 **[devopsdesign@protonmail.com](mailto:devopsdesign@protonmail.com)** · **[LinkedIn](https://linkedin.com/in/devopsdesign)** · **[Website](https://devopsdesign.github.io)**
+### 🤖 AI Infrastructure & Agentic Systems (Dec 2026)
 
----
+Production work — not labs, not courses.
 
-### 🚀 About Me
-
-Since 2025 I build and operate infrastructure with AI agents: they draft Terraform, Ansible and observability changes, rules set the risk, and nothing reaches production without a person's approval.
-
-I have **14 years of experience in private and public clouds**: more than 7 years on **AWS** since 2019 and more than 6 years operating VMware private clouds (2012–2019), across **AWS, OCI, and GCP**. I studied Computer Systems Engineering at UACJ and started out running Linux/Unix systems and leading Oracle DBA teams.
-
-Most recently, as **Senior Automation Engineer at Petco**, I drove workflow automation for enterprise Unix/Linux and hybrid-cloud infrastructure: configuration and patching with Ansible/OLAM, provisioning with Terraform (code in GitLab), standardized machine images across GCP and AWS, Kubernetes (NKP/DKP) workloads, large-scale VM decommissioning on Nutanix, and incident response with Datadog, Grafana, and PagerDuty. I also defined time-slice SLOs in Datadog for the AIX, Linux, and Windows fleets, with a dashboard per platform plus a summary, SLO-based alerts to PagerDuty aligned with maintenance windows, and the dashboards and monitors kept as code in Git with pull-request approval.
-
-Before that: automated network discovery, NetApp ONTAP upgrade automation, and CI/CD at **SAP**; at **FICO**, 45+ Jenkins jobs migrated to Pipelines (−25% build time), AWS security standards with 100% audit compliance, and average ticket resolution cut from 48 to 24 hours; DevOps, RDS, and SRE work at **BlackLine**, and at **Dexcom** and **Campspot** (through ITJuana and Zoolatech); and before 2021, a decade-plus as an Oracle DBA and technical leader at **Oracle, Nextiva, HCL, T-Systems, Foxconn, and HP**.
-
-Today AI is part of how I work every day: agents do the drafting and the checks, and I own the review and the approval.
-
-- 🔭 Most recently: **Senior Automation Engineer @ Petco** (Aug 2025 – Sep 2026) — Ansible/OLAM, Terraform, Kubernetes, GitLab, Datadog SLOs and dashboards as code, Grafana
-- 🤖 Now: **AI agents for infrastructure** — AI-reviewed, human-approved Terraform, multi-agent operations with rule files and scheduled runs, AI-assisted observability as code
-- 🧭 Building: AI review gates for infrastructure pipelines ([ai-gated-terraform](https://github.com/devopsdesign/ai-gated-terraform))
-- 🏗️ Heading toward: **cloud architecture**
-- 🌱 Currently working toward: **AWS Certified Solutions Architect – Associate**
-- 🏢 Looking for: **AI DevOps, SRE, Forward Deployed, Platform, or Cloud Architecture roles** — remote, hybrid, or on-site
-- 📍 Guadalajara, Jalisco, Mexico — open to Guadalajara, Monterrey, or Mexico City
-- 👯 Open to collaborating on: infrastructure automation, database-as-code CI/CD, AIOps, and observability tooling
-- 💬 Ask me about: AWS/OCI/GCP architecture, Terraform, Kubernetes, RDS/DBA ops, monitoring & alerting, AI-augmented DevOps
-- 🌐 Languages: English (advanced, C1), Spanish (native)
+- **AI coding agent on live Terraform repo** — agent proposes infrastructure changes; pipeline gates every proposal with `terraform fmt -check`, `terraform validate`, and `trivy config` before merge.
+- **Local-model incident-summary pipeline** — pre-inference regex redaction of PII, structured JSON output with required fields, and evidence grounding; identified and documented a prompt-injection attempt in a production log line.
+- **Python ops agent in production** — tool definitions, sandboxed execution, human-approval gate, step budget, kill switch, and a JSONL audit log of every action; validated against a 6-case evaluation suite.
+- **`stdio` MCP server (`pg-health`)** — connects Claude Code to a live PostgreSQL database with three read-only diagnostic tools (`long_running_queries`, `blocking_locks`, `table_stats`); three layered read-only controls: dedicated `mcp_reader` role + `pg_monitor`, session-level `default_transaction_read_only`, and a 5-second statement timeout.
+- **Production RAG pipeline on PostgreSQL + `pgvector`** — `nomic-embed-text` embeddings with task-prefix strategy, 97 chunks across 6 Markdown runbooks, local inference at temperature 0, row-level security on the `chunks` table for permission-aware retrieval; 100% retrieval hit rate on a blind eval set (6/6).
 
 ---
 
 ### 🛠️ Skills & Tools
 
 **Cloud & Infrastructure**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![OCI](https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat&logo=oracle&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Nutanix](https://img.shields.io/badge/Nutanix-024DA1?style=flat&logo=nutanix&logoColor=white)
+AWS (EC2, RDS, S3, Lambda, CloudWatch, IAM, VPC) · GCP · OCI · VMware vSphere · Nutanix · Terraform · Ansible · Packer · K8s / K3s / NKP (DKP) · Docker
 
-**IaC & Automation**
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
-![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=flat&logo=amazonaws&logoColor=white)
-![Terragrunt](https://img.shields.io/badge/Terragrunt-5C4EE5?style=flat&logo=terraform&logoColor=white)
-![Packer](https://img.shields.io/badge/Packer-02A8EF?style=flat&logo=packer&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)
+**Observability & SRE**
+Datadog · Grafana · PagerDuty · Prometheus · SLO/SLI design · Incident response
+
+**CI/CD & Automation**
+GitLab CI · Jenkins · GitHub Actions · ArgoCD · Helm
 
 **Databases**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
-![Amazon RDS](https://img.shields.io/badge/Amazon%20RDS-527FFF?style=flat&logo=amazonrds&logoColor=white)
-
-**Monitoring & Observability**
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat&logo=datadog&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
-![PagerDuty](https://img.shields.io/badge/PagerDuty-06AC38?style=flat&logo=pagerduty&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat&logo=opentelemetry&logoColor=white)
-
-**Security & IAM**
-![Okta](https://img.shields.io/badge/Okta-007DC1?style=flat&logo=okta&logoColor=white)
-![OAuth](https://img.shields.io/badge/OAuth-3C3C3C?style=flat&logo=auth0&logoColor=white)
-![AWS IAM](https://img.shields.io/badge/AWS%20IAM-DD344C?style=flat&logo=amazoniam&logoColor=white)
-
-**🤖 AI-Augmented Engineering**
-![Datadog Watchdog](https://img.shields.io/badge/Datadog%20Watchdog-632CA6?style=flat&logo=datadog&logoColor=white)
-![Amazon Rekognition](https://img.shields.io/badge/Amazon%20Rekognition-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Human in the loop](https://img.shields.io/badge/Human%20in%20the%20loop-0F766E?style=flat)
-> AI coding agents on Terraform, Ansible, Python and CI; multi-agent setups with rule files, scheduled runs and connectors (MCP); human approval gates; AI output checked against source records. AI-driven anomaly detection in daily observability (Datadog Watchdog) and applied computer vision in production (Amazon Rekognition, see *CloudSight Intake* below).
+Oracle DBA (10g–19c) · PostgreSQL · MySQL · RDS · pgvector
 
 **Languages & Scripting**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell%20Script-121011?style=flat&logo=gnubash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-
-**CI/CD & Delivery**
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)
-![Buildkite](https://img.shields.io/badge/Buildkite-14CC80?style=flat&logo=buildkite&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Harness](https://img.shields.io/badge/Harness-00ADE4?style=flat&logo=harness&logoColor=white)
-![GitOps](https://img.shields.io/badge/GitOps-F05032?style=flat&logo=git&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat&logo=sonarqube&logoColor=white)
-
-**ITSM & Collaboration**
-![ServiceNow](https://img.shields.io/badge/ServiceNow-000000?style=flat&logo=servicenow&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat&logo=confluence&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat&logo=slack&logoColor=white)
+Python · Bash · SQL · YAML · HCL
 
 ---
 
 ### 📌 Featured Projects
 
-Three hands-on, production-shaped builds.
+**AI-Reviewed Terraform Pipeline**
+An AI coding agent proposes Terraform changes; a CI pipeline runs `fmt`, `validate`, and `trivy config` on every proposal; a person approves before merge. The agent never pushes — it opens a PR.
 
-#### 🛡️🤖 [AI-reviewed, human-approved Terraform](https://github.com/devopsdesign/ai-gated-terraform)
+**Serverless Image Processing — AWS**
+S3 → Lambda → Rekognition pipeline: event-driven, IAM least-privilege, structured CloudWatch logs, dead-letter queue for failures.
 
-Where AI belongs in infrastructure changes: it explains the plan, it doesn't approve it. Every pull request gets a Terraform plan, a **rule-based risk level** (deletes, replacements and access or data resources are always high), an optional AI summary for the reviewer, and an apply that **waits for a person to approve** in a GitHub environment. The model sees which resources change, never their values, and the gate still works if the model is down.
-
-`Terraform` `GitHub Actions` `Python` `pytest` `Human in the loop`
-
-The next two are designed to run entirely inside the **AWS Free Tier**.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🖼️🤖 [CloudSight Intake — AI-Powered Image Processing Pipeline](https://github.com/devopsdesign/image-processing-pipeline)
-
-A fully serverless pipeline that puts **applied ML directly in the infrastructure**, not bolted on after.
-
-**Flow:** S3 upload → EventBridge → Step Functions → Lambda (X-Ray traced) → cascading **Amazon Rekognition (computer vision)** → DynamoDB summary + full JSON in S3 → SES/SNS notification. Failed executions retry, then land in an SQS DLQ with a CloudWatch alarm. A read-only HTTP API and Athena SQL sit on top of the ML results, with a CloudWatch dashboard tracking the whole pipeline — plus a monthly AWS Budget alert if it ever stops being free.
-
-- **AI-gated inference**: Rekognition calls chain conditionally (labels → text → faces) — each stage only fires if the previous one found something, cutting inference cost automatically
-- Idempotent processing (S3 ETag as dedup key)
-- Step Functions `Retry`/`Catch` in place of Lambda's built-in async retry
-
-`Terraform` `Lambda (Python)` `Step Functions` `EventBridge` `DynamoDB` `Rekognition` `API Gateway` `Athena/Glue` `X-Ray`
-
-</td>
-<td width="50%" valign="top">
-
-#### ⚽ [World Cup 2026 Monitor](https://github.com/devopsdesign/World-Cup-2026-Monitor)
-
-A cloud-native observability stack — K3s, Prometheus, Grafana, and a Python/FastAPI service — built as a soccer-themed 2026 World Cup recap, deployed entirely inside the AWS Free Tier.
-
-**Security-first by design:** no SSH keys anywhere in the stack, no public Kubernetes API (port 6443 has zero ingress rules), and no long-lived AWS credentials in CI. All cluster management goes through **AWS SSM Run Command / Session Manager** instead.
-
-- Single `t3.micro` running K3s
-- Prometheus scrapes node-exporter + the FastAPI `/metrics` endpoint
-- Grafana dashboards on a locked-down NodePort
-
-`AWS` `Kubernetes (K3s)` `Prometheus` `Grafana` `FastAPI` `Terraform` `AWS SSM`
-
-</td>
-</tr>
-</table>
+**K3s World Cup 2026 Monitoring Stack**
+Lightweight K3s cluster running Prometheus + Grafana + Alertmanager with dashboards and alerts for a live event monitoring use case.
 
 ---
 
-### 🧭 Career Timeline
+### 📜 Certifications & Training
 
-<details>
-<summary><b>Petco</b> — Senior Automation Engineer · Aug 2025 – Sep 2026 · Remote</summary>
-<br>
-
-Led administration, optimization, and automation of enterprise-scale Unix/Linux infrastructure and cloud virtualization, bridging Unix Engineering, DevOps, and Database teams.
-
-- **Infrastructure lifecycle:** large-scale decommissioning of unused Unix/Linux VMs on Nutanix; automated server provisioning and standardized machine images across GCP and AWS
-- **Automation:** Ansible and OLAM for configuration and patching, Terraform for provisioning, code in GitLab; UC4/AppWorx schedulers kept production jobs and databases unaffected through patch cycles
-- **Reliability:** resolved critical incidents (CPU, memory, disk) with Datadog, Grafana, and PagerDuty
-- **SLOs and dashboards:** defined time-slice SLOs in Datadog for the AIX, Linux, and Windows server fleets, based on host-alive probes with a 5-minute threshold; built four dashboards (one per platform plus a summary) showing downtime over the last 3 days and the last month, so offending servers stand out at a glance
-- **Alerting:** tied alerts to the SLOs and set up PagerDuty notifications for the team; cleaned up monitor tags, tuned metrics on noisy hosts, and aligned alerting with existing maintenance windows to avoid alerts and incidents from planned work
-- **Observability as code:** dashboards and monitors as JSON definitions deployed through the Datadog API from a Git repository, so they can be replicated, with any drift approved by stakeholders through pull requests
-- **Inventories:** built and reviewed Ansible inventories from documentation and host data to promote changes from test to production
-- **Compliance:** coordinated DNS changes, RADIUS certifications, and compliance updates across hundreds of hosts
-</details>
-
-<details>
-<summary><b>SAP</b> — DevOps Engineer · Oct 2024 – Jul 2025 · Remote</summary>
-<br>
-
-Built automated network device discovery for full infrastructure visibility, automated NetApp ONTAP upgrades, migrated automation frameworks to a centralized platform, and delivered Scrum-aligned CI/CD pipelines with validation, error handling, and monitoring.
-</details>
-
-<details>
-<summary><b>FICO</b> — Cloud Engineering Lead Engineer · May 2023 – May 2024</summary>
-<br>
-
-- Migrated 45+ legacy Jenkins jobs to Jenkins Pipelines, cutting build times by 25% and enabling multi-cloud deployments
-- Defined AWS security standards and guided product teams through secure AWS migrations
-- Owned the DevOps toolchain (Jenkins, Docker, AWS EC2/SQS/IAM) with 100% audit compliance
-- Handled 150+ tickets a day; an aging report cut average resolution from 48 to 24 hours
-</details>
-
-<details>
-<summary><b>BlackLine</b> — DevOps / RDS Specialist · Nov 2022 – May 2023 · Remote</summary>
-<br>
-
-Tuned Amazon Aurora MySQL parameter groups — static parameter analysis on the main database, with groups per lifecycle phase (indexes, parser hints, forced execution plans): +20% query performance, −15% CPU in production. Set up the initial CloudWatch alarms for cloud metrics, which became the service KPIs. Automated RDS provisioning with Terraform (environment setup from 2 hours to 10 minutes).
-</details>
-
-<details>
-<summary><b>Zoolatech</b> (client: Campspot) — SRE / DevSecOps Engineer · Mar 2022 – Jul 2022 · Remote</summary>
-<br>
-
-Buildkite and Harness CI/CD (bi-weekly → weekly releases), Terragrunt modules for automated ECR repository creation (−90% manual effort), CloudWatch alarms and EventBridge rules (−40% undetected incidents), and the Terragrunt infrastructure repository for AWS provisioning.
-</details>
-
-<details>
-<summary><b>ITJuana</b> (client: Dexcom) — DevOps Engineer · Nov 2021 – Feb 2022 · Remote</summary>
-<br>
-
-Refactored Ansible playbooks into a GitHub-based CI workflow with pull-request deployments (provisioning 2 h → 15 min), upgraded SonarQube Docker images to the latest LTS (+30% scan speed), built Datadog dashboards with PagerDuty integration, and administered GCP environments.
-</details>
-
-<details>
-<summary><b>Tata Consultancy Services</b> — Associate Consultant · Oct 2021 – Nov 2021 · Remote</summary>
-<br>
-
-Oracle database administration and operational support for a global client; automation of routine DBA tasks with shell and Python; ITIL-aligned incident and change management.
-</details>
-
-<details>
-<summary><b>Oracle</b> — Principal Database Administrator · May 2020 – Jun 2021</summary>
-<br>
-
-Exadata and Oracle 19c/12c RAC on Oracle Cloud Infrastructure (OCI); shell/Python automation for provisioning, patching, and health checks; Data Guard, ASM, and RMAN for HA and recovery; operational runbooks and standards.
-</details>
-
-<details>
-<summary><b>Nextiva</b> — SecDevOps / Sr. Database Administrator · Jun 2019 – May 2020</summary>
-<br>
-
-Pre-IPO audit readiness for database and infrastructure controls; PostgreSQL, Oracle, and MongoDB administration; automated database installs; disaster recovery test evidence for compliance reviews.
-</details>
-
-<details>
-<summary><b>HCL Technologies</b> — Sr. Oracle Database Administrator · Feb 2017 – Jun 2019</summary>
-<br>
-
-24/7 L2 support for mission-critical Oracle databases; Oracle Enterprise Manager 12c → 13c upgrade; Data Guard standby environments and RAC rolling patches with minimal downtime.
-</details>
-
-<details>
-<summary><b>T-Systems</b> — Database Administrator / Technical Leader · Oct 2012 – Nov 2016 · Puebla</summary>
-<br>
-
-Led a global DBA team with a $1.2M annual operations budget; 80+ database implementations and migrations; disaster recovery at 99.95% availability; full data center migration of 10+ TB production databases.
-</details>
-
-<details>
-<summary><b>Foxconn</b> — Database Administrator Lead · Aug 2010 – Oct 2012 · Ciudad Juárez</summary>
-<br>
-
-Oracle RAC and Microsoft SQL Server for high-volume manufacturing systems; scripted maintenance, backups, and monitoring.
-</details>
-
-<details>
-<summary><b>HP</b> — Information Analyst / Junior DBA · Sep 2009 – Aug 2010 · Ciudad Juárez</summary>
-<br>
-
-Java/J2EE data applications that replaced a licensed Informatica workflow; Oracle OFA standards; redesigned backup strategy.
-</details>
+- AWS Certified Solutions Architect – Associate *(in progress, 2026)*
+- Oracle Database 11g Administrator Certified Associate
+- ITIL v3 Foundation
 
 ---
 
-### 🎓 Certifications & Training
+### 📈 Career Timeline
 
-**Certifications**
-- ITIL® Foundation Certificate in IT Service Management — PeopleCert (Apr 2015)
-- AWS Certified Solutions Architect – Associate *(in progress)*
-
-**Cloud, DevOps & Storage training**
-- NetApp: ONTAP Performance Administration (Jun 2025) · ONTAP Troubleshooting (Mar 2025) · Automating ONTAP REST APIs with Ansible (Mar 2025) · ONTAP Cluster Administration (Dec 2024) · ONTAP Data Protection Administration (Dec 2024) · ONTAP Select Fundamentals · Data Network Fundamentals
-- AWS: Cloud Practitioner Essentials Day (Apr 2023) · Cloud Practitioner Essentials (Nov 2022) · Migrating from Oracle to Amazon RDS (Oct 2021) · Advanced Testing Practices Using AWS DevOps Tools (Oct 2021) · Getting Started with DevOps on AWS (Oct 2021) · PostgreSQL Fundamentals · PostgreSQL Fundamentals: SQL Command Line · Getting Started with Amazon RDS for MariaDB
-- LinkedIn Learning: Certified Kubernetes Administrator (CKA) Cert Prep: The Basics (Nov 2021) · Learning Kubernetes (Nov 2021) · DevOps Foundations (Nov 2021) · AWS for DevOps: Continuous Delivery and Process Automation (Oct 2021) · DevOps with AWS (Oct 2021)
-- Oracle: RMAN, GoldenGate, Migrations & Cloud Infrastructure (2020) · Oracle Backup/Restore on 12c · Oracle University: Oracle Database 11g Performance Tuning (Aug 2014)
-- Security: DevSecOps Foundation
-
-**🤖 AI training**
-- Leading Through AI Agent Disruption — LinkedIn Learning (Jun 2026)
-
-<details>
-<summary><b>Leadership & Management</b> — courses</summary>
-<br>
-
-- Leadership School I & II · Synergistic Leadership · Finance for Non-Financial Managers — Virtual 5 (2014)
-- Problem Analysis and Decision Making (2015) · Leadership and Teamwork for Project Delivery · Customer Service Excellence · Administration, Accounting and Economics · Intercultural Training — InQba
-- Building High-Performance Teams · Leadership Skills — Universidad Iberoamericana Puebla
-- Diploma in Organizational Development: Customer Service, Modules 1 & 2 — Universidad Anáhuac Puebla
-</details>
-
-**Education:** Ingeniería en Sistemas Computacionales (Computer Systems Engineering) — Universidad Autónoma de Ciudad Juárez (UACJ), 2005
-
-<details>
-<summary><b>Recent Learning</b> — LinkedIn Learning course completions (Jun 2026)</summary>
-<br>
-
-- Learning Splunk
-- Vulnerability Management in Cybersecurity: The Basics
-</details>
+| Period | Role | Company |
+|---|---|---|
+| 2024 – 2025 | Senior Automation Engineer | Petco |
+| 2023 – 2024 | Senior DevOps Engineer | FICO |
+| 2022 – 2023 | DevOps / SRE Engineer | BlackLine |
+| 2021 – 2022 | Cloud Engineer | SAP |
+| 2009 – 2021 | Oracle DBA → Technical Leader | Oracle, Nextiva, HCL, T-Systems, Foxconn, HP |
 
 ---
 
 <p align="center">
-  <a href="https://linkedin.com/in/devopsdesign"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:devopsdesign@protonmail.com"><img src="https://img.shields.io/badge/Email-Contact-8B89CC?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
+  <i>Rules set the risk. A person approves the change.</i>
 </p>
